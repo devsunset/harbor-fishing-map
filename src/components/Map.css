@@ -1,0 +1,16 @@
+.coast-map{position:relative;isolation:isolate;height:440px;min-height:0;background:#e9f1f4}
+.coast-canvas{width:100%;height:100%;background:#e9f1f4;font:inherit;z-index:0}
+.coast-control,.coast-statuses,.coast-notice,.coast-error{border:1px solid var(--border);border-radius:7px;background:var(--color-surface);box-shadow:0 2px 7px #15324618;color:var(--color-primary)}
+.coast-control{display:flex;align-items:center;gap:6px;padding:8px 10px;font-size:12px;font-weight:650}
+.coast-control:hover{background:#f3f7f9}.coast-overview,.coast-key{position:absolute;left:12px}.coast-overview{top:12px}.coast-key{bottom:20px}
+.coast-statuses{position:absolute;bottom:calc(100% + 4px);padding:10px;display:grid;gap:7px;white-space:nowrap;font-size:11px}
+.coast-statuses span{display:flex;align-items:center;gap:6px}.coast-statuses i{width:8px;height:8px;border-radius:50%}
+.zone-allowed{background:#0969da}.zone-restricted{background:#cf2436}.zone-conditional{background:#b36b09}.zone-access{background:#8054a9}.zone-unknown{background:#75818a}
+.coast-pin{box-sizing:border-box;border:2px solid white;border-radius:50%;box-shadow:0 0 0 1px #263644cc,0 2px 4px #15233266;color:white;display:grid;place-items:center}
+.coast-pin.zone-unknown{background:#53616c}
+.coast-pin svg{display:block;width:18px;height:18px;pointer-events:none}
+.coast-pin:hover,.coast-pin:focus-visible{outline:3px solid var(--color-accent)}.coast-notice,.coast-error{position:absolute;left:50%;transform:translateX(-50%);padding:8px 10px;font-size:12px;max-width:90%;width:max-content}.coast-notice{top:55px}.coast-error{bottom:56px}.coast-error button{text-decoration:underline;font-weight:700}
+.coast-map .leaflet-control-zoom{border:1px solid var(--border);overflow:hidden;border-radius:7px}.coast-map .leaflet-control-attribution{font:9px/1.5 Arial,sans-serif}
+.coast-statuses strong{margin-left:auto;padding-left:12px;font-variant-numeric:tabular-nums}
+.port-national{background:#2855aa}.port-local{background:#247345}.port-village{background:#ac7114}.port-community{background:#7845a3}
+.shared-location{display:block;padding:6px 0;text-align:left;text-decoration:underline;color:var(--color-primary)}

@@ -1,0 +1,2762 @@
+[
+  {
+    "id": "fipa-2442",
+    "name": "대변항",
+    "region": "부산",
+    "district": "기장군",
+    "address": "부산광역시 기장군 기장읍 기장해안로 606",
+    "category": "국가어항",
+    "latitude": 35.2242162,
+    "longitude": 129.2302694,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2450",
+    "name": "방어진항",
+    "region": "울산",
+    "district": "동구",
+    "address": "울산광역시 동구 성끝4길 1",
+    "category": "국가어항",
+    "latitude": 35.481705,
+    "longitude": 129.4324671,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2480",
+    "name": "격포항",
+    "region": "전북",
+    "district": "부안군",
+    "address": "전북특별자치도 부안군 변산면 격포항길 64-7",
+    "category": "국가어항",
+    "latitude": 35.6203348,
+    "longitude": 126.4707037,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2555",
+    "name": "위미항",
+    "region": "제주",
+    "district": "서귀포시",
+    "address": "제주특별자치도 서귀포시 남원읍 위미중앙로196번길 6-13",
+    "category": "국가어항",
+    "latitude": 33.2712755,
+    "longitude": 126.6623803,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2460",
+    "name": "강릉항",
+    "region": "강원",
+    "district": "강릉시",
+    "address": "강원특별자치도 강릉시 창해로 14번길 51-26",
+    "category": "국가어항",
+    "latitude": 37.7727966,
+    "longitude": 128.9528667,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2474",
+    "name": "홍원항",
+    "region": "충남",
+    "district": "서천군",
+    "address": "충청남도 서천군 서면 홍원길 130-7",
+    "category": "국가어항",
+    "latitude": 36.1590049,
+    "longitude": 126.4994555,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2441",
+    "name": "다대포항",
+    "region": "부산",
+    "district": "사하구",
+    "address": "부산광역시 사하구 다대동로8번길 12",
+    "category": "국가어항",
+    "latitude": 35.0542127,
+    "longitude": 128.9724603,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2443",
+    "name": "천성항",
+    "region": "부산",
+    "district": "강서구",
+    "address": "부산광역시 강서구 가덕해안로 761",
+    "category": "국가어항",
+    "latitude": 35.0303221,
+    "longitude": 128.8145661,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2444",
+    "name": "어유정항",
+    "region": "인천",
+    "district": "강화군",
+    "address": "인천광역시 강화군 삼산면 어류정길177번길 117",
+    "category": "국가어항",
+    "latitude": 37.6453604,
+    "longitude": 126.3432718,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2445",
+    "name": "덕적도항",
+    "region": "인천",
+    "district": "옹진군",
+    "address": "인천광역시 옹진군 덕적면 덕적북로 509",
+    "category": "국가어항",
+    "latitude": 37.250417,
+    "longitude": 126.1159109,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2446",
+    "name": "진두항",
+    "region": "인천",
+    "district": "옹진군",
+    "address": "인천광역시 옹진군 영흥면 영흥북로 34",
+    "category": "국가어항",
+    "latitude": 37.2559575,
+    "longitude": 126.4997982,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2447",
+    "name": "선진포항",
+    "region": "인천",
+    "district": "옹진군",
+    "address": "인천광역시 옹진군 대청면 대청로 22-2",
+    "category": "국가어항",
+    "latitude": 37.826009,
+    "longitude": 124.7149613,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2448",
+    "name": "소래포구항",
+    "region": "인천",
+    "district": "남동구",
+    "address": "인천광역시 남동구 논현동 장도로 86-18",
+    "category": "국가어항",
+    "latitude": 37.3973244,
+    "longitude": 126.7388283,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2449",
+    "name": "정자항",
+    "region": "울산",
+    "district": "북구",
+    "address": "울산광역시 북구 정자1길 60-12",
+    "category": "국가어항",
+    "latitude": 35.6183079,
+    "longitude": 129.451751,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2451",
+    "name": "궁평항",
+    "region": "경기",
+    "district": "화성시",
+    "address": "경기도 화성시 서신면 궁평항로 1049-24",
+    "category": "국가어항",
+    "latitude": 37.116029,
+    "longitude": 126.6812747,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2452",
+    "name": "대진항(강원)",
+    "region": "강원",
+    "district": "고성군",
+    "address": "강원특별자치도 고성군 현내면 대진항길 100",
+    "category": "국가어항",
+    "latitude": 38.4997943,
+    "longitude": 128.4247635,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2453",
+    "name": "거진항",
+    "region": "강원",
+    "district": "고성군",
+    "address": "강원특별자치도 고성군 거진읍 거진항1길 62-3",
+    "category": "국가어항",
+    "latitude": 38.4456776,
+    "longitude": 128.4617319,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2454",
+    "name": "공현진항",
+    "region": "강원",
+    "district": "고성군",
+    "address": "강원특별자치도 고성군 죽왕면 공현진해변길 78-1",
+    "category": "국가어항",
+    "latitude": 38.3548356,
+    "longitude": 128.5122976,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2455",
+    "name": "아야진항",
+    "region": "강원",
+    "district": "고성군",
+    "address": "강원특별자치도 고성군 토성면 아야진해변길 101",
+    "category": "국가어항",
+    "latitude": 38.2739594,
+    "longitude": 128.5557422,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2456",
+    "name": "대포항",
+    "region": "강원",
+    "district": "속초시",
+    "address": "강원특별자치도 속초시 대포동 대포항희망길 69",
+    "category": "국가어항",
+    "latitude": 38.1746398,
+    "longitude": 128.6064111,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2457",
+    "name": "수산항",
+    "region": "강원",
+    "district": "양양군",
+    "address": "강원특별자치도 양양군 손양면 수산1길 26-41",
+    "category": "국가어항",
+    "latitude": 38.0802893,
+    "longitude": 128.6733664,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2458",
+    "name": "남애항",
+    "region": "강원",
+    "district": "양양군",
+    "address": "강원특별자치도 양양군 현남면 매바위길 115",
+    "category": "국가어항",
+    "latitude": 37.9437799,
+    "longitude": 128.7854334,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2459",
+    "name": "사천진항",
+    "region": "강원",
+    "district": "강릉시",
+    "address": "강원특별자치도 강릉시 진리해변길 68-20",
+    "category": "국가어항",
+    "latitude": 37.8374985,
+    "longitude": 128.8762325,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2461",
+    "name": "금진항",
+    "region": "강원",
+    "district": "강릉시",
+    "address": "강원특별자치도 강릉시 옥계면 헌화로 460",
+    "category": "국가어항",
+    "latitude": 37.6525771,
+    "longitude": 129.0518165,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2462",
+    "name": "덕산항",
+    "region": "강원",
+    "district": "삼척시",
+    "address": "강원특별자치도 삼척시 근덕면 덕산해안로 200-23",
+    "category": "국가어항",
+    "latitude": 37.3777601,
+    "longitude": 129.2534325,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2463",
+    "name": "궁촌항",
+    "region": "강원",
+    "district": "삼척시",
+    "address": "강원특별자치도 삼척시 근덕면 궁촌해변길 140-27",
+    "category": "국가어항",
+    "latitude": 37.3275289,
+    "longitude": 129.2690119,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2464",
+    "name": "장호항",
+    "region": "강원",
+    "district": "삼척시",
+    "address": "강원특별자치도 삼척시 근덕면 장호항길 111",
+    "category": "국가어항",
+    "latitude": 37.2881246,
+    "longitude": 129.317628,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2465",
+    "name": "임원항",
+    "region": "강원",
+    "district": "삼척시",
+    "address": "강원특별자치도 삼척시 원덕읍 임원항구로 16",
+    "category": "국가어항",
+    "latitude": 37.2296988,
+    "longitude": 129.3445945,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2466",
+    "name": "삼길포항",
+    "region": "충남",
+    "district": "서산시",
+    "address": "충청남도 서산시 대산읍 삼길포1로 63",
+    "category": "국가어항",
+    "latitude": 37.0033015,
+    "longitude": 126.4520982,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2467",
+    "name": "모항항",
+    "region": "충남",
+    "district": "태안군",
+    "address": "충청남도 태안군 소원면 모항항길 122-27",
+    "category": "국가어항",
+    "latitude": 36.7754804,
+    "longitude": 126.1355659,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2468",
+    "name": "안흥항",
+    "region": "충남",
+    "district": "태안군",
+    "address": "충청남도 태안군 근흥면 안흥1길 36",
+    "category": "국가어항",
+    "latitude": 36.6809395,
+    "longitude": 126.1525036,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2469",
+    "name": "영목항",
+    "region": "충남",
+    "district": "태안군",
+    "address": "충청남도 태안군 고남면 영목항로 72",
+    "category": "국가어항",
+    "latitude": 36.3996148,
+    "longitude": 126.426704,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2470",
+    "name": "남당항",
+    "region": "충남",
+    "district": "홍성군",
+    "address": "충청남도 홍성군 서부면 남당항로213번길 1",
+    "category": "국가어항",
+    "latitude": 36.5389404,
+    "longitude": 126.4703876,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2471",
+    "name": "오천항",
+    "region": "충남",
+    "district": "보령시",
+    "address": "충청남도 보령시 오천면 소성리 700-86",
+    "category": "국가어항",
+    "latitude": 36.4390891,
+    "longitude": 126.5195956,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2472",
+    "name": "외연도항",
+    "region": "충남",
+    "district": "보령시",
+    "address": "충청남도 보령시 오천면 외연도1길 64",
+    "category": "국가어항",
+    "latitude": 36.2265024,
+    "longitude": 126.0804505,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2473",
+    "name": "무창포항",
+    "region": "충남",
+    "district": "보령시",
+    "address": "충청남도 보령시 웅천읍 열린바다2길 46",
+    "category": "국가어항",
+    "latitude": 36.2484361,
+    "longitude": 126.5370539,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2475",
+    "name": "장고항",
+    "region": "충남",
+    "district": "당진시",
+    "address": "충청남도 당진시 석문면 장고항로 334-27",
+    "category": "국가어항",
+    "latitude": 37.0334784,
+    "longitude": 126.5579475,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2476",
+    "name": "어청도항",
+    "region": "전북",
+    "district": "군산시",
+    "address": "전북특별자치도 군산시 옥도면 어청도길 49-4",
+    "category": "국가어항",
+    "latitude": 36.1172056,
+    "longitude": 125.9818492,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2477",
+    "name": "연도항(전북)",
+    "region": "전북",
+    "district": "군산시",
+    "address": "전북특별자치도 군산시 옥도면 연도1길 1-2",
+    "category": "국가어항",
+    "latitude": 36.0822639,
+    "longitude": 126.4425681,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2478",
+    "name": "말도항",
+    "region": "전북",
+    "district": "군산시",
+    "address": "전북특별자치도 군산시 옥도면 말도길 70",
+    "category": "국가어항",
+    "latitude": 35.8545028,
+    "longitude": 126.3181007,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2479",
+    "name": "개야도항",
+    "region": "전북",
+    "district": "군산시",
+    "address": "전북특별자치도 군산시 옥도면 개야도길 7",
+    "category": "국가어항",
+    "latitude": 36.0326319,
+    "longitude": 126.5558329,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2481",
+    "name": "위도항",
+    "region": "전북",
+    "district": "부안군",
+    "address": "전북특별자치도 부안군 위도면 위도로 30",
+    "category": "국가어항",
+    "latitude": 35.6174973,
+    "longitude": 126.3033335,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2482",
+    "name": "구시포항",
+    "region": "전북",
+    "district": "고창군",
+    "address": "전북특별자치도 고창군 상하면 구시포해변길 84",
+    "category": "국가어항",
+    "latitude": 35.449338,
+    "longitude": 126.4409384,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2483",
+    "name": "계마항",
+    "region": "전남",
+    "district": "영광군",
+    "address": "전라남도 영광군 홍농읍 계마길 29",
+    "category": "국가어항",
+    "latitude": 35.3944717,
+    "longitude": 126.407226,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2484",
+    "name": "안마항",
+    "region": "전남",
+    "district": "영광군",
+    "address": "전라남도 영광군 낙월면 안마길 17",
+    "category": "국가어항",
+    "latitude": 35.3453532,
+    "longitude": 126.0158833,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2485",
+    "name": "향화도항",
+    "region": "전남",
+    "district": "영광군",
+    "address": "전라남도 영광군 염산면 옥실리 1106-34",
+    "category": "국가어항",
+    "latitude": 35.1694647,
+    "longitude": 126.3599773,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2486",
+    "name": "전장포항",
+    "region": "전남",
+    "district": "신안군",
+    "address": "전라남도 신안군 임자면 전장포길 908",
+    "category": "국가어항",
+    "latitude": 35.1379409,
+    "longitude": 126.1438061,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2487",
+    "name": "우이도항",
+    "region": "전남",
+    "district": "신안군",
+    "address": "전라남도 신안군 도초면 우이진리길 16",
+    "category": "국가어항",
+    "latitude": 34.6208393,
+    "longitude": 125.8546083,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2488",
+    "name": "가거도항",
+    "region": "전남",
+    "district": "신안군",
+    "address": "전라남도 신안군 흑산면 가거도길 1",
+    "category": "국가어항",
+    "latitude": 34.0509132,
+    "longitude": 125.1294153,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2489",
+    "name": "송도항",
+    "region": "전남",
+    "district": "신안군",
+    "address": "전라남도 신안군 지도읍 송도2길 66",
+    "category": "국가어항",
+    "latitude": 35.0441151,
+    "longitude": 126.2032384,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2490",
+    "name": "수품항",
+    "region": "전남",
+    "district": "진도군",
+    "address": "전라남도 진도군 의신면 수품길 67",
+    "category": "국가어항",
+    "latitude": 34.3793611,
+    "longitude": 126.3065722,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2491",
+    "name": "서망항",
+    "region": "전남",
+    "district": "진도군",
+    "address": "전라남도 진도군 임회면 서망항길 50-17",
+    "category": "국가어항",
+    "latitude": 34.3670967,
+    "longitude": 126.1350438,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2492",
+    "name": "서거차항",
+    "region": "전남",
+    "district": "진도군",
+    "address": "전라남도 진도군 조도면 서거차도1길 54",
+    "category": "국가어항",
+    "latitude": 34.2536708,
+    "longitude": 125.9180316,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2493",
+    "name": "초평항",
+    "region": "전남",
+    "district": "진도군",
+    "address": "전라남도 진도군 의신면 초사리 509-7",
+    "category": "국가어항",
+    "latitude": 34.4125262,
+    "longitude": 126.3371396,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2494",
+    "name": "어란진항",
+    "region": "전남",
+    "district": "해남군",
+    "address": "전라남도 해남군 송지면 어란로 469",
+    "category": "국가어항",
+    "latitude": 34.3508582,
+    "longitude": 126.4749343,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2495",
+    "name": "마량항",
+    "region": "전남",
+    "district": "강진군",
+    "address": "전라남도 강진군 마량면 미항로 150",
+    "category": "국가어항",
+    "latitude": 34.4494188,
+    "longitude": 126.8178173,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2496",
+    "name": "당목항",
+    "region": "전남",
+    "district": "완도군",
+    "address": "전라남도 완도군 약산면 해동2길 6",
+    "category": "국가어항",
+    "latitude": 34.3836308,
+    "longitude": 126.9343635,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2497",
+    "name": "사동항(전남)",
+    "region": "전남",
+    "district": "완도군",
+    "address": "전라남도 완도군 금일읍 사동길 55-1",
+    "category": "국가어항",
+    "latitude": 34.334893,
+    "longitude": 127.0760194,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2498",
+    "name": "도장항",
+    "region": "전남",
+    "district": "완도군",
+    "address": "전라남도 완도군 금일읍 장정리 821",
+    "category": "국가어항",
+    "latitude": 34.3666356,
+    "longitude": 127.0159134,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2499",
+    "name": "청산도항",
+    "region": "전남",
+    "district": "완도군",
+    "address": "전라남도 완도군 청산면 청산로 49-1",
+    "category": "국가어항",
+    "latitude": 34.1792901,
+    "longitude": 126.8580754,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2500",
+    "name": "소안항",
+    "region": "전남",
+    "district": "완도군",
+    "address": "전라남도 완도군 소안면 소안로 1079",
+    "category": "국가어항",
+    "latitude": 34.1495216,
+    "longitude": 126.6312276,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2501",
+    "name": "보옥항",
+    "region": "전남",
+    "district": "완도군",
+    "address": "전라남도 완도군 보길면 보길로 1172-43",
+    "category": "국가어항",
+    "latitude": 34.1278083,
+    "longitude": 126.5145403,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2502",
+    "name": "여서항",
+    "region": "전남",
+    "district": "완도군",
+    "address": "전라남도 완도군 청산면 여서도길 1-1",
+    "category": "국가어항",
+    "latitude": 33.987973,
+    "longitude": 126.9239405,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2503",
+    "name": "이목항",
+    "region": "전남",
+    "district": "완도군",
+    "address": "전라남도 완도군 노화읍 노화로 863",
+    "category": "국가어항",
+    "latitude": 34.176726,
+    "longitude": 126.5709278,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2504",
+    "name": "회진항",
+    "region": "전남",
+    "district": "장흥군",
+    "address": "전라남도 장흥군 회진면 회진리 2184",
+    "category": "국가어항",
+    "latitude": 34.4824943,
+    "longitude": 126.9410899,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2505",
+    "name": "녹동항",
+    "region": "전남",
+    "district": "고흥군",
+    "address": "전라남도 고흥군 도양읍 목넘가는길 19",
+    "category": "국가어항",
+    "latitude": 34.5274454,
+    "longitude": 127.1326368,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2506",
+    "name": "풍남항",
+    "region": "전남",
+    "district": "고흥군",
+    "address": "전라남도 고흥군 풍양면 천마로 1418-17",
+    "category": "국가어항",
+    "latitude": 34.5188634,
+    "longitude": 127.2445577,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2507",
+    "name": "발포항",
+    "region": "전남",
+    "district": "고흥군",
+    "address": "전라남도 고흥군 도화면 충무사길 109",
+    "category": "국가어항",
+    "latitude": 34.484692,
+    "longitude": 127.3379895,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2508",
+    "name": "여호항",
+    "region": "전남",
+    "district": "고흥군",
+    "address": "전라남도 고흥군 점암면 여호해안길 81",
+    "category": "국가어항",
+    "latitude": 34.6605205,
+    "longitude": 127.4706374,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2509",
+    "name": "시산항",
+    "region": "전남",
+    "district": "고흥군",
+    "address": "전라남도 고흥군 도양읍 시산석금길 26",
+    "category": "국가어항",
+    "latitude": 34.395082,
+    "longitude": 127.259612,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2510",
+    "name": "오천항",
+    "region": "전남",
+    "district": "고흥군",
+    "address": "전라남도 고흥군 금산면 거금일주로 1605",
+    "category": "국가어항",
+    "latitude": 34.4334601,
+    "longitude": 127.2104405,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2511",
+    "name": "국동항",
+    "region": "전남",
+    "district": "여수시",
+    "address": "전라남도 여수시 어항단지로 24",
+    "category": "국가어항",
+    "latitude": 34.7250259,
+    "longitude": 127.7129806,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2512",
+    "name": "낭도항",
+    "region": "전남",
+    "district": "여수시",
+    "address": "전라남도 여수시 화정면 여산길 150",
+    "category": "국가어항",
+    "latitude": 34.6004057,
+    "longitude": 127.5416254,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2513",
+    "name": "돌산항",
+    "region": "전남",
+    "district": "여수시",
+    "address": "전라남도 여수시 돌산읍 망월대길 14",
+    "category": "국가어항",
+    "latitude": 34.6147924,
+    "longitude": 127.7233883,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2514",
+    "name": "안도항",
+    "region": "전남",
+    "district": "여수시",
+    "address": "전라남도 여수시 남면 서고지길 16",
+    "category": "국가어항",
+    "latitude": 34.4773601,
+    "longitude": 127.7973847,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2515",
+    "name": "연도항(전남)",
+    "region": "전남",
+    "district": "여수시",
+    "address": "전라남도 여수시 남면 연도길 300-6",
+    "category": "국가어항",
+    "latitude": 34.4318837,
+    "longitude": 127.8001225,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2516",
+    "name": "초도항",
+    "region": "전남",
+    "district": "여수시",
+    "address": "전라남도 여수시 삼산면 대동해안길 32",
+    "category": "국가어항",
+    "latitude": 34.2402299,
+    "longitude": 127.2464704,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2517",
+    "name": "죽변항",
+    "region": "경북",
+    "district": "울진군",
+    "address": "경상북도 울진군 죽변면 죽변항길 124",
+    "category": "국가어항",
+    "latitude": 37.0577514,
+    "longitude": 129.4247605,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2518",
+    "name": "오산항",
+    "region": "경북",
+    "district": "울진군",
+    "address": "경상북도 울진군 매화면 망양정로 104",
+    "category": "국가어항",
+    "latitude": 36.892609,
+    "longitude": 129.4166983,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2519",
+    "name": "사동항(경북)",
+    "region": "경북",
+    "district": "울진군",
+    "address": "경상북도 울진군 기성면 사동1길 206-9",
+    "category": "국가어항",
+    "latitude": 36.8276835,
+    "longitude": 129.4461497,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2520",
+    "name": "구산항",
+    "region": "경북",
+    "district": "울진군",
+    "address": "경상북도 울진군 기성면 구산봉산로 126-4",
+    "category": "국가어항",
+    "latitude": 36.76095,
+    "longitude": 129.4718625,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2521",
+    "name": "대진항(경북)",
+    "region": "경북",
+    "district": "영덕군",
+    "address": "경상북도 영덕군 영해면 영덕대게로 2740",
+    "category": "국가어항",
+    "latitude": 36.5583787,
+    "longitude": 129.4324854,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2522",
+    "name": "축산항",
+    "region": "경북",
+    "district": "영덕군",
+    "address": "경상북도 영덕군 축산면 축산항길 75",
+    "category": "국가어항",
+    "latitude": 36.5085742,
+    "longitude": 129.4494536,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2523",
+    "name": "구계항",
+    "region": "경북",
+    "district": "영덕군",
+    "address": "경상북도 영덕군 남정면 구계1길 6-7",
+    "category": "국가어항",
+    "latitude": 36.3199806,
+    "longitude": 129.3804725,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2524",
+    "name": "호미곶항",
+    "region": "경북",
+    "district": "포항시",
+    "address": "경상북도 포항시 남구 호미곶면 구만길 292",
+    "category": "국가어항",
+    "latitude": 36.0802976,
+    "longitude": 129.5595651,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2525",
+    "name": "양포항",
+    "region": "경북",
+    "district": "포항시",
+    "address": "경상북도 포항시 남구 장기면 양포리 9-32",
+    "category": "국가어항",
+    "latitude": 35.8814609,
+    "longitude": 129.5198633,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2526",
+    "name": "감포항",
+    "region": "경북",
+    "district": "경주시",
+    "address": "경상북도 경주시 감포읍 감포항구길 34-19",
+    "category": "국가어항",
+    "latitude": 35.8083172,
+    "longitude": 129.5046421,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2527",
+    "name": "읍천항",
+    "region": "경북",
+    "district": "경주시",
+    "address": "경상북도 경주시 양남면 양남항구길 46",
+    "category": "국가어항",
+    "latitude": 35.6933729,
+    "longitude": 129.4753387,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2528",
+    "name": "현포항",
+    "region": "경북",
+    "district": "울릉군",
+    "address": "경상북도 울릉군 북면 울릉순환로 2625",
+    "category": "국가어항",
+    "latitude": 37.5263184,
+    "longitude": 130.825502,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2529",
+    "name": "저동항",
+    "region": "경북",
+    "district": "울릉군",
+    "address": "경상북도 울릉군 울릉읍 봉래1길 19-11",
+    "category": "국가어항",
+    "latitude": 37.4915324,
+    "longitude": 130.9113202,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2530",
+    "name": "남양항",
+    "region": "경북",
+    "district": "울릉군",
+    "address": "경상북도 울릉군 서면 울릉순환로 1310",
+    "category": "국가어항",
+    "latitude": 37.46747,
+    "longitude": 130.8342129,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2531",
+    "name": "외포항",
+    "region": "경남",
+    "district": "거제시",
+    "address": "경상남도 거제시 장목면 외포리 57-2",
+    "category": "국가어항",
+    "latitude": 34.9397888,
+    "longitude": 128.7176606,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2532",
+    "name": "능포항",
+    "region": "경남",
+    "district": "거제시",
+    "address": "경상남도 거제시 능포로16길 21",
+    "category": "국가어항",
+    "latitude": 34.8846709,
+    "longitude": 128.7397107,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2533",
+    "name": "지세포항",
+    "region": "경남",
+    "district": "거제시",
+    "address": "경상남도 거제시 일운면 지세포해안로 91",
+    "category": "국가어항",
+    "latitude": 34.8298984,
+    "longitude": 128.7053884,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2534",
+    "name": "구조라항",
+    "region": "경남",
+    "district": "거제시",
+    "address": "경상남도 거제시 일운면 구조라로 49",
+    "category": "국가어항",
+    "latitude": 34.8044033,
+    "longitude": 128.6953912,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2535",
+    "name": "다대다포항",
+    "region": "경남",
+    "district": "거제시",
+    "address": "경상남도 거제시 남부면 다대5길 46-1",
+    "category": "국가어항",
+    "latitude": 34.7322456,
+    "longitude": 128.6283121,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2536",
+    "name": "대포근포항",
+    "region": "경남",
+    "district": "거제시",
+    "address": "경상남도 거제시 남부면 대포길 77",
+    "category": "국가어항",
+    "latitude": 34.7150751,
+    "longitude": 128.5860582,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2537",
+    "name": "장목항",
+    "region": "경남",
+    "district": "거제시",
+    "address": "경상남도 거제시 장목면 장목7길 21-1",
+    "category": "국가어항",
+    "latitude": 34.9904252,
+    "longitude": 128.6815157,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2538",
+    "name": "광암항",
+    "region": "경남",
+    "district": "창원시",
+    "address": "경상남도 창원시 마산합포구 진동면 요장리 233-40",
+    "category": "국가어항",
+    "latitude": 35.1030902,
+    "longitude": 128.4985785,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2539",
+    "name": "원전항",
+    "region": "경남",
+    "district": "창원시",
+    "address": "경상남도 창원시 마산합포구 구산면 이순신로 734",
+    "category": "국가어항",
+    "latitude": 35.0665676,
+    "longitude": 128.627507,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2540",
+    "name": "맥전포항",
+    "region": "경남",
+    "district": "고성군",
+    "address": "경상남도 고성군 하일면 춘암리 790-7",
+    "category": "국가어항",
+    "latitude": 34.8997784,
+    "longitude": 128.1645014,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2541",
+    "name": "남포항",
+    "region": "경남",
+    "district": "고성군",
+    "address": "경상남도 고성군 고성읍 공룡로 3070",
+    "category": "국가어항",
+    "latitude": 34.9583428,
+    "longitude": 128.3217275,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2542",
+    "name": "삼덕항",
+    "region": "경남",
+    "district": "통영시",
+    "address": "경상남도 통영시 산양읍 원항1길 3",
+    "category": "국가어항",
+    "latitude": 34.7956802,
+    "longitude": 128.3838062,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2543",
+    "name": "호두항",
+    "region": "경남",
+    "district": "통영시",
+    "address": "경상남도 통영시 한산면 호두2길 4-1",
+    "category": "국가어항",
+    "latitude": 34.7391814,
+    "longitude": 128.5026135,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2544",
+    "name": "능양항",
+    "region": "경남",
+    "district": "통영시",
+    "address": "경상남도 통영시 사량면 능양길 45",
+    "category": "국가어항",
+    "latitude": 34.8087623,
+    "longitude": 128.2390651,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2545",
+    "name": "욕지항",
+    "region": "경남",
+    "district": "통영시",
+    "address": "경상남도 통영시 욕지면 욕지일주로 53",
+    "category": "국가어항",
+    "latitude": 34.631355,
+    "longitude": 128.2663752,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2546",
+    "name": "매물도항",
+    "region": "경남",
+    "district": "통영시",
+    "address": "경상남도 통영시 한산면 당금길 33",
+    "category": "국가어항",
+    "latitude": 34.6477903,
+    "longitude": 128.575429,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2547",
+    "name": "신수항",
+    "region": "경남",
+    "district": "사천시",
+    "address": "경상남도 사천시 신수서길 1-48",
+    "category": "국가어항",
+    "latitude": 34.903324,
+    "longitude": 128.0745249,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2548",
+    "name": "물건항",
+    "region": "경남",
+    "district": "남해군",
+    "address": "경상남도 남해군 삼동면 동부대로1030번길 42-26",
+    "category": "국가어항",
+    "latitude": 34.7937496,
+    "longitude": 128.0528168,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2549",
+    "name": "미조항",
+    "region": "경남",
+    "district": "남해군",
+    "address": "경상남도 남해군 미조면 미조로 235",
+    "category": "국가어항",
+    "latitude": 34.7105988,
+    "longitude": 128.0468968,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2550",
+    "name": "노량항",
+    "region": "경남",
+    "district": "하동군",
+    "address": "경상남도 하동군 금남면 노량해안길 24",
+    "category": "국가어항",
+    "latitude": 34.9481484,
+    "longitude": 127.861226,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2551",
+    "name": "김녕항",
+    "region": "제주",
+    "district": "제주시",
+    "address": "제주특별자치도 제주시 구좌읍 구좌해안로 229-16",
+    "category": "국가어항",
+    "latitude": 33.5582322,
+    "longitude": 126.737177,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2552",
+    "name": "도두항",
+    "region": "제주",
+    "district": "제주시",
+    "address": "제주특별자치도 제주시 도공로 2",
+    "category": "국가어항",
+    "latitude": 33.5060463,
+    "longitude": 126.464966,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2553",
+    "name": "신양항",
+    "region": "제주",
+    "district": "제주시",
+    "address": "제주특별자치도 제주시 추자면 추자로 576-4",
+    "category": "국가어항",
+    "latitude": 33.9451916,
+    "longitude": 126.3280757,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  },
+  {
+    "id": "fipa-2554",
+    "name": "모슬포항",
+    "region": "제주",
+    "district": "서귀포시",
+    "address": "제주특별자치도 서귀포시 대정읍 하모항구로 30",
+    "category": "국가어항",
+    "latitude": 33.216896,
+    "longitude": 126.2508199,
+    "status": "unknown",
+    "source": {
+      "name": "한국어촌어항공단 · 국가어항 현황",
+      "url": "https://www.fipa.or.kr/fipa/cntnts/i-148/dir.do"
+    },
+    "locationCheckedAt": "2026-12-15",
+    "verification": {
+      "status": "unverified",
+      "checkedAt": null,
+      "note": "공식 낚시 규제 근거 미등록"
+    },
+    "allowedZones": [],
+    "restrictedZones": [],
+    "accessRestrictions": []
+  }
+]

@@ -64,11 +64,50 @@ function Viewport({harbors, fitRequest}: {harbors: Harbor[]; fitRequest: number}
 type ClusterProps = {
   pins: Harbor[]; colocated: Map<string, Harbor[]>; selected: Harbor | null; onSelect: (h: Harbor) => void
 }
+type ClusterGroupLayer = L.MarkerClusterGroup | L.LayerGroup
+
+/**
+ * leaflet.markercluster(UMD)가 전역 L 또는 모듈 L에 붙인 클러스터 팩토리를
+ * 어떤 번들러/호스팅 환경에서도 안전하게 찾아 생성한다.
+ * 팩토리·생성자가 모두 없으면 일반 LayerGroup으로 폴백해 크래시 없이 핀을 표시한다.
+ */
+function createClusterGroup(options: L.MarkerClusterGroupOptions): ClusterGroupLayer {
+  const localL = L as unknown as Record<string, unknown>
+  const globalL = typeof window !== 'undefined'
+    ? (window as unknown as { L?: Record<string, unknown> }).L
+    : undefined
+  const pick = (key: string): unknown =>
+    typeof localL[key] === 'function' ? localL[key]
+      : typeof globalL?.[key] === 'function' ? globalL[key]
+      : undefined
+
+  const factory = pick('markerClusterGroup') as
+    | ((this: unknown, o: L.MarkerClusterGroupOptions) => ClusterGroupLayer)
+    | undefined
+  if (factory) {
+    try {
+      return factory.call(localL.markerClusterGroup === factory ? L : globalL, options)
+    } catch { /* 아래 생성자/레이어 그룹 폴백 시도 */ }
+  }
+
+  const Ctor = pick('MarkerClusterGroup') as
+    | (new (o: L.MarkerClusterGroupOptions) => ClusterGroupLayer)
+    | undefined
+  if (Ctor) {
+    try { return new Ctor(options) } catch { /* 아래 레이어 그룹 폴백 */ }
+  }
+
+  return L.layerGroup()
+}
+
+function isClusterGroup(group: ClusterGroupLayer): group is L.MarkerClusterGroup {
+  return typeof (group as Partial<L.MarkerClusterGroup>).zoomToShowLayer === 'function'
+}
 
 /** 1,026개 핀을 zoom 단계에 따라 숫자 클러스터로 묶어 렌더링한다. */
 function ClusterLayer({pins, colocated, selected, onSelect}: ClusterProps) {
   const map = useMap()
-  const groupRef = useRef<L.MarkerClusterGroup | null>(null)
+  const groupRef = useRef<ClusterGroupLayer | null>(null)
   const markersRef = useRef<Map<string, L.Marker>>(new Map())
   const onSelectRef = useRef(onSelect)
   const selectedRef = useRef(selected)
@@ -76,7 +115,7 @@ function ClusterLayer({pins, colocated, selected, onSelect}: ClusterProps) {
   useEffect(() => { selectedRef.current = selected }, [selected])
 
   useEffect(() => {
-    const group = L.markerClusterGroup({
+    const group = createClusterGroup({
       showCoverageOnHover: false,
       maxClusterRadius: (zoom: number) => (zoom >= 11 ? 44 : 62),
       zoomToBoundsOnClick: true,
@@ -131,7 +170,8 @@ function ClusterLayer({pins, colocated, selected, onSelect}: ClusterProps) {
       markers.set(h.id, marker)
       layers.push(marker)
     }
-    group.addLayers(layers)
+    if (isClusterGroup(group)) group.addLayers(layers)
+    else for (const layer of layers) group.addLayer(layer)
     const currentSelected = selectedRef.current
     if (currentSelected) markers.get(currentSelected.id)?.setZIndexOffset(500)
     markersRef.current = markers
@@ -147,7 +187,7 @@ function ClusterLayer({pins, colocated, selected, onSelect}: ClusterProps) {
     if (map.getZoom() !== targetZoom || !map.getBounds().contains(marker.getLatLng())) {
       map.setView(marker.getLatLng(), targetZoom, {animate: false})
     }
-    group.zoomToShowLayer(marker, () => {})
+    if (isClusterGroup(group)) group.zoomToShowLayer(marker, () => {})
   }, [selected, map])
 
   return null

@@ -14,10 +14,15 @@ const paths: Record<string,string> = {
   flag:'M5 22V3m0 1q4-3 8 0t7 0v9q-3 3-7 0t-8 0',external:'M14 3h7v7m0-7L11 13M10 5H4v15h15v-6',
   boat:'m2 14 10-3 10 3-4 6H6ZM6 12V7h12v5M10 7V3h4v4',
   compass:'m15 8-2 6-5 2 2-6ZM22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0',
-  key:'M14 4a5 5 0 1 1-2 9L5 20H2v-3l8-8a5 5 0 0 1 4-5Z',check:'m4 12 5 5L20 6',shield:'m12 2 8 4v6q0 6-8 10-8-4-8-10V6Z'
+  key:'M14 4a5 5 0 1 1-2 9L5 20H2v-3l8-8a5 5 0 0 1 4-5Z',check:'m4 12 5 5L20 6',shield:'m12 2 8 4v6q0 6-8 10-8-4-8-10V6Z',
+  locate:'M12 2v3m0 14v3M2 12h3m14 0h3M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0',
+  copy:'M9 9h11v11H9zM5 15H4V4h11v1',
+  navigation:'m3 11 19-9-9 19-2-8-8-2Z',
+  wind:'M3 8h11a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7a2.5 2.5 0 1 1-2.5 2.5',
+  sort:'M7 4v16m0 0-3-3m3 3 3-3M17 20V4m0 0-3 3m3-3 3 3'
 }
-export default function Icon({name,size=18,style}:{name:string,size?:number,style?:CSSProperties}) {
+export default function Icon({name,size=18,style}:{name:string;size?:number;style?:CSSProperties}) {
   return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor"
-    strokeWidth="1.65" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" style={style}>
-    <path d={paths[name]} /></svg>
+    strokeWidth="1.65" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false" style={style}>
+    <path d={paths[name] ?? paths.info} /></svg>
 }
